@@ -1,0 +1,9 @@
+streamlit
+openai
+ddgs
+requests
+beautifulsoup4
+chromadb
+pandas
+matplotlib
+pytest

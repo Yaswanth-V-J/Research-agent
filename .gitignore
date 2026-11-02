@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+.pytest_cache/
+
+# Environment and keys
+.env
+*.env
+
+# Project caches and logs
+eval_cache/
+eval_results/
+results_cache/
+chroma_db/
+.chroma/
+*.log
+honeypot_actions.log
+
+# Streamlit
+.streamlit/
+
